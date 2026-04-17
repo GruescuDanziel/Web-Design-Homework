@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Gruescu Ipatie-Daniel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Gruescu Ipatie-Daniel</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="data.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <h1>Contact</h1>
+    <p>If you have a question about one of my projects, want to collaborate on something, or just want to get in touch, use the form below. I try to reply within a couple of days.</p>
+
+    <form action="#" method="post" novalidate>
+
+      <div class="form-group">
+        <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="name" name="name" autocomplete="name" required aria-required="true">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" required aria-required="true">
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+        <select id="subject" name="subject" required aria-required="true">
+          <option value="" disabled selected>Select one</option>
+          <option value="collaboration">Collaboration</option>
+          <option value="feedback">Feedback on a project</option>
+          <option value="internship">Internship / job</option>
+          <option value="question">General question</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>How did you find this site?</legend>
+        <ul class="radio-list" role="list">
+          <li>
+            <label><input type="radio" name="source" value="github"> GitHub</label>
+          </li>
+          <li>
+            <label><input type="radio" name="source" value="university"> Through university</label>
+          </li>
+          <li>
+            <label><input type="radio" name="source" value="friend"> A friend</label>
+          </li>
+          <li>
+            <label><input type="radio" name="source" value="other"> Other</label>
+          </li>
+        </ul>
+      </fieldset>
+
+      <fieldset>
+        <legend>What are you interested in?</legend>
+        <ul class="check-list" role="list">
+          <li>
+            <label><input type="checkbox" name="interest" value="frontend"> Front-end work</label>
+          </li>
+          <li>
+            <label><input type="checkbox" name="interest" value="oss"> Open source</label>
+          </li>
+          <li>
+            <label><input type="checkbox" name="interest" value="internship"> Internship opportunities</label>
+          </li>
+          <li>
+            <label><input type="checkbox" name="interest" value="other"> Something else</label>
+          </li>
+        </ul>
+      </fieldset>
+
+      <div class="form-group">
+        <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="message" name="message" required aria-required="true"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>
+          <input type="checkbox" name="consent" value="yes" required aria-required="true">
+          I agree that my message may be stored so you can reply to me. <span class="req" aria-hidden="true">*</span>
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit">Send</button>
+        <button type="reset">Clear</button>
+      </div>
+
+    </form>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gruescu Ipatie-Daniel &mdash; <a href="contact.html">Contact</a></p>
+  </footer>
+
+</body>
+</html>
